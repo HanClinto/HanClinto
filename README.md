@@ -30,8 +30,9 @@ Poke around, make yourself at home, and please feel free to reach out and introd
 ## Open Source Contributions
 
 <!-- GITHUB-CONTRIBUTIONS:START -->
-Outside contributions: [51 merged public PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+-user%3AHanClinto&type=pullrequests) into [17 outside repositories](#outside-repositories).
+Outside contributions: [52 merged public PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+-user%3AHanClinto&type=pullrequests) into [17 outside repositories](#outside-repositories).
 
+- [Follow-up fixes for the Responses review](https://github.com/Miya555orz/llama.cpp/pull/2) - _(2026-12-08)_ - Miya555orz/llama.cpp
 - [Suggested amendments to your PR #31638](https://github.com/Miya555orz/llama.cpp/pull/1) - _(2026-12-05)_ - Miya555orz/llama.cpp
 - [\[Grammars\] Optimization: Single lookup, remove extra copies - 1.2x-1.3x speedup](https://github.com/ggml-org/llama.cpp/pull/26885) - _(2026-09-13)_ - ggml-org/llama.cpp
 - [docs: standardize copyable command examples](https://github.com/NVIDIA/NemoClaw/pull/4759) - _(2026-06-08)_ - NVIDIA/NemoClaw
@@ -39,7 +40,6 @@ Outside contributions: [51 merged public PRs](https://github.com/search?q=author
 - [Add Qwen3.5 to model catalog (Unsloth quants)](https://github.com/ggml-org/Llama-macOS/pull/63) - _(2026-03-13)_ - ggml-org/Llama-macOS
 - [ffmpeg compiler flag for video understanding](https://github.com/tc-mb/llama.cpp/pull/32) - _(2024-10-09)_ - tc-mb/llama.cpp
 - [JSON Schema to GBNF integration tests](https://github.com/ggml-org/llama.cpp/pull/7790) - _(2024-06-22)_ - ggml-org/llama.cpp
-- [Build: Fix potential race condition](https://github.com/ggml-org/llama.cpp/pull/8781) - _(2024-07-31)_ - ggml-org/llama.cpp
 
 <details>
 <summary id="outside-repositories">Outside repositories</summary>
@@ -48,6 +48,7 @@ Outside contributions: [51 merged public PRs](https://github.com/search?q=author
 - [magefree/mage](https://github.com/magefree/mage) - [8 merged PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Amagefree%2Fmage&type=pullrequests)
 - [dssjon/biblos](https://github.com/dssjon/biblos) - [5 merged PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Adssjon%2Fbiblos&type=pullrequests)
 - [cheshire-cat-ai/core](https://github.com/cheshire-cat-ai/core) - [2 merged PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Acheshire-cat-ai%2Fcore&type=pullrequests)
+- [Miya555orz/llama.cpp](https://github.com/Miya555orz/llama.cpp) - [2 merged PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3AMiya555orz%2Fllama.cpp&type=pullrequests)
 - [ochafik/llama.cpp](https://github.com/ochafik/llama.cpp) - [2 merged PRs](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Aochafik%2Fllama.cpp&type=pullrequests)
 - [cvat-ai/cvat](https://github.com/cvat-ai/cvat) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Acvat-ai%2Fcvat&type=pullrequests)
 - [facebookresearch/nle](https://github.com/facebookresearch/nle) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Afacebookresearch%2Fnle&type=pullrequests)
@@ -56,7 +57,6 @@ Outside contributions: [51 merged public PRs](https://github.com/search?q=author
 - [githubteacher/everyone-oct-2015](https://github.com/githubteacher/everyone-oct-2015) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Agithubteacher%2Feveryone-oct-2015&type=pullrequests)
 - [githubteacher/intro-oct-2015](https://github.com/githubteacher/intro-oct-2015) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Agithubteacher%2Fintro-oct-2015&type=pullrequests)
 - [huggingface/huggingface.js](https://github.com/huggingface/huggingface.js) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Ahuggingface%2Fhuggingface.js&type=pullrequests)
-- [Miya555orz/llama.cpp](https://github.com/Miya555orz/llama.cpp) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3AMiya555orz%2Fllama.cpp&type=pullrequests)
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3ANVIDIA%2FNemoClaw&type=pullrequests)
 - [Sigafoos/spelunky](https://github.com/Sigafoos/spelunky) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3ASigafoos%2Fspelunky&type=pullrequests)
 - [tc-mb/llama.cpp](https://github.com/tc-mb/llama.cpp) - [1 merged PR](https://github.com/search?q=author%3AHanClinto+is%3Apr+is%3Amerged+repo%3Atc-mb%2Fllama.cpp&type=pullrequests)
